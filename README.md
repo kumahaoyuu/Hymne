@@ -6,12 +6,52 @@ Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne �
 
 **Windows 10 / 11 x64**　·　在线安装器约 594 KiB　·　需要 .NET Framework 4.8
 
+遇到“很少有人下载”的提示？[查看 Edge 下载图解](#edge-download)。
+
 1. 打开安装器，选择安装位置。点击文件夹图标选择目录，安装器会在其中创建 Hymne 文件夹。
 2. 按需勾选「创建桌面快捷方式」和「开机自启动」。首次安装默认创建桌面快捷方式，开机自启动默认关闭。
 3. 点击「下载并安装」。安装器会自动下载约 511 MiB 的资源，校验后安装。建议预留 1.5 GB 可用空间。下载中断时，重新选择同一个安装位置即可继续。
 4. 点击「打开 Hymne」。首次使用需设置聊天模型和看屏模型，随后可以在工作台左侧扫码连接微信。
 
 安装器支持中文和 English。登录 Windows 后自动启动时，工作台会收至系统托盘。可在 Windows 设置的「应用 → 启动」中关闭自启动。
+
+<a id="edge-download"></a>
+
+## Edge 提示“很少有人下载”时怎么办？
+
+Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [kumahaoyuu/Hymne 的发布页](https://github.com/kumahaoyuu/Hymne/releases/latest)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
+
+**1. 打开下载菜单，选择「保留」。**
+
+在 Edge 下载列表中找到 `HymneSetup.exe`，点击文件右侧红圈里的 **「…」**，然后选择 **「保留」**。
+
+<img src="docs/edge-1.png" width="516" alt="Edge 下载列表中，点击 HymneSetup.exe 右侧的三个点">
+
+**2. 展开「删除」右侧的选项。**
+
+在“打开前请确保信任”窗口中，点击 **「删除」右侧的向下箭头**，不要点击「删除」本身。
+
+**3. 选择「仍然保留」。**
+
+点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/latest/download/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
+
+<p>
+  <img src="docs/edge-2.png" width="45%" alt="第 2 步，点击删除按钮右侧红圈中的下拉箭头">
+  <img src="docs/edge-3.png" width="45%" alt="第 3 步，在展开的菜单里选择仍然保留">
+</p>
+
+<details>
+<summary>如何核对安装器的 SHA-256？</summary>
+
+在下载文件夹里打开 PowerShell，运行下面的命令。若文件名中带有 `(1)`，请按实际文件名修改命令。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
+```
+
+将输出中的 `Hash` 与 `SHA256SUMS.txt` 中 `HymneSetup.exe` 对应的值逐位比较，忽略字母大小写。如果不一致，请不要运行。
+
+</details>
 
 ## 三条可以直接发给微信助手的指令
 
