@@ -4,7 +4,7 @@ Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne �
 
 ## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/latest/download/HymneSetup.exe)
 
-**Windows 10 / 11 x64**　·　在线安装器约 594 KiB　·　需要 .NET Framework 4.8
+**Windows 10 / 11 x64**　·　在线安装器约 612 KiB　·　需要 .NET Framework 4.8
 
 遇到“很少有人下载”的提示？[查看 Edge 下载图解](#edge-download)。
 
@@ -61,6 +61,13 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
 
 ## 升级与卸载
 
-升级前请等待运行中的任务结束，再从托盘退出旧版。卸载请在 Windows 设置的「应用」中找到 Hymne。配置和历史记录保留在本机。
+升级前请等待当前任务结束，从托盘退出旧版，再用新版安装器安装到原目录。
+
+从 0.9.14 起，打开 **设置 → 通用 → 应用管理 → 卸载 Hymne** 即可选择卸载方式。也可以从托盘退出后，在 Windows 设置的「应用」里卸载。
+
+- **仅卸载应用** 为默认选项。移除本次安装的程序、快捷方式和启动项，保留本机设置与历史记录。
+- **彻底卸载** 需勾选「同时永久删除本机数据」并确认。额外清除本机保存的 API 密钥、微信绑定、聊天与任务记录、用量数据、应用截图缓存和导入的素材副本。此操作不可撤销，其他沿用同一份本机配置的旧版也会受影响。
+
+两种方式都会保留个人工作文件、备份、已下载的微信附件和原始素材。卸载不会撤销服务商签发的密钥，或删除微信和其他服务中的数据。
 
 当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/latest)
