@@ -2,6 +2,10 @@
 
 Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne 可以通过微信提醒你查看进度、处理报错或回复程序的输入请求。
 
+**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/latest/download/HymneSetup.exe)
+
+[![Hymne 宣传片《电脑在跑，你也可以。》点击封面在线观看，时长 3 分 15 秒](docs/hymne-film.jpg)](https://kumahaoyuu.github.io/Hymne/)
+
 ## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/latest/download/HymneSetup.exe)
 
 **Windows 10 / 11 x64**　·　在线安装器约 612 KiB　·　需要 .NET Framework 4.8
