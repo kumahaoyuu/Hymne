@@ -1,14 +1,23 @@
-# Hymne
+# Hymne v1.0.0
 
 Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne 可以通过微信提醒你查看进度、处理报错或回复程序的输入请求。
 
-**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/latest/download/HymneSetup.exe)
+**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.0/HymneSetup.exe)
 
 [![Hymne 宣传片《电脑在跑，你也可以。》点击封面在线观看，时长 3 分 15 秒](docs/hymne-film.jpg)](https://kumahaoyuu.github.io/Hymne/)
 
-## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/latest/download/HymneSetup.exe)
+## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.0/HymneSetup.exe)
 
-**Windows 10 / 11 x64**　·　在线安装器约 612 KiB　·　需要 .NET Framework 4.8
+**Windows 10 / 11 x64**　·　在线安装器约 612 KiB　·　需要 .NET Framework 4.8　·　[版本说明](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.0)
+
+### v1.0.0 更新
+
+- 微信合并密集进度，优先发送结束通知。发送「托管列表」可补查结果。
+- 支持远程填写参数、按回车使用默认值和回复“是／否”。
+- 程序弹窗需要处理时，提醒你回到电脑操作。
+- 已结束的任务记录可以单条或批量删除。
+
+### 安装步骤
 
 遇到“很少有人下载”的提示？[查看 Edge 下载图解](#edge-download)。
 
@@ -23,7 +32,7 @@ Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne �
 
 ## Edge 提示“很少有人下载”时怎么办？
 
-Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [kumahaoyuu/Hymne 的发布页](https://github.com/kumahaoyuu/Hymne/releases/latest)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
+Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [Hymne v1.0.0 发布页](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.0)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
 
 **1. 打开下载菜单，选择「保留」。**
 
@@ -37,7 +46,7 @@ Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请
 
 **3. 选择「仍然保留」。**
 
-点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/latest/download/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
+点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.0/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
 
 <p>
   <img src="docs/edge-2.png" width="45%" alt="第 2 步，点击删除按钮右侧红圈中的下拉箭头">
@@ -67,11 +76,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
 
 升级前请等待当前任务结束，从托盘退出旧版，再用新版安装器安装到原目录。
 
-从 0.9.14 起，打开 **设置 → 通用 → 应用管理 → 卸载 Hymne** 即可选择卸载方式。也可以从托盘退出后，在 Windows 设置的「应用」里卸载。
+打开 **设置 → 通用 → 应用管理 → 卸载 Hymne** 即可选择卸载方式。也可以从托盘退出后，在 Windows 设置的「应用」里卸载。
 
 - **仅卸载应用** 为默认选项。移除本次安装的程序、快捷方式和启动项，保留本机设置与历史记录。
 - **彻底卸载** 需勾选「同时永久删除本机数据」并确认。额外清除本机保存的 API 密钥、微信绑定、聊天与任务记录、用量数据、应用截图缓存和导入的素材副本。此操作不可撤销，其他沿用同一份本机配置的旧版也会受影响。
 
 两种方式都会保留个人工作文件、备份、已下载的微信附件和原始素材。卸载不会撤销服务商签发的密钥，或删除微信和其他服务中的数据。
 
-当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/latest)
+当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.0)
