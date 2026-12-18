@@ -1,21 +1,21 @@
-# Hymne v1.0.0
+# Hymne v1.0.1
 
 Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne 可以通过微信提醒你查看进度、处理报错或回复程序的输入请求。
 
-**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.0/HymneSetup.exe)
+**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.1/HymneSetup.exe)
 
 [![Hymne 宣传片《电脑在跑，你也可以。》点击封面在线观看，时长 3 分 15 秒](docs/hymne-film.jpg)](https://kumahaoyuu.github.io/Hymne/)
 
-## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.0/HymneSetup.exe)
+## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.1/HymneSetup.exe)
 
-**Windows 10 / 11 x64**　·　在线安装器约 612 KiB　·　需要 .NET Framework 4.8　·　[版本说明](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.0)
+**Windows 10 / 11 x64**　·　在线安装器约 612 KiB　·　需要 .NET Framework 4.8　·　[版本说明](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.1)
 
-### v1.0.0 更新
+### v1.0.1 更新
 
-- 微信合并密集进度，优先发送结束通知。发送「托管列表」可补查结果。
-- 支持远程填写参数、按回车使用默认值和回复“是／否”。
-- 程序弹窗需要处理时，提醒你回到电脑操作。
-- 已结束的任务记录可以单条或批量删除。
+- **微信回复弹窗**　直接托管 Python 脚本时，可回复 Tk 的「保存 / 不保存 / 取消」和 Windows 上 `messagebox.askyesno` 的「是 / 否」。
+- **无提示输入**　默认识别 `input()` 和 `sys.stdin.readline()`，无需额外开启。
+- **异常摘要**　显示 ValueError、KeyError、IndexError、PermissionError 或 RuntimeError，并给出排查建议。
+- **进度提醒**　支持脚本仅向工作目录的 `train.log` 写入进度。上一阶段达到 100% 后，下一阶段会重新计数，提醒合并规则保持不变。
 
 ### 安装步骤
 
@@ -32,7 +32,7 @@ Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne �
 
 ## Edge 提示“很少有人下载”时怎么办？
 
-Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [Hymne v1.0.0 发布页](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.0)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
+Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [Hymne v1.0.1 发布页](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.1)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
 
 **1. 打开下载菜单，选择「保留」。**
 
@@ -46,7 +46,7 @@ Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请
 
 **3. 选择「仍然保留」。**
 
-点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.0/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
+点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.1/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
 
 <p>
   <img src="docs/edge-2.png" width="45%" alt="第 2 步，点击删除按钮右侧红圈中的下拉箭头">
@@ -72,6 +72,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
 - 「托管列表」可查看本次会话中已开启微信提醒的任务。
 - 转发一份代码文件，收到「收到啦~接下来要做些什么吗」后，发送「用 VS Code 打开它，不要运行」。需要运行时请先核对代码来源，再按提示确认。
 
+## 如何回复托管任务
+
+收到等待通知后，按 `托管 任务编号 提示码 内容` 的格式回复，例如 `托管 A1B2C3 D4E5F6 保存`。请换成这次通知里的两个编号。空行回复「回车」。选项提交后，等待程序回传最终结果。
+
+弹窗回复适用于直接托管、在脚本开头导入 tkinter 的 Python 脚本。按钮组需唯一匹配且可用。其他弹窗请回电脑处理。仅观察已有进程时无法接管输入。
+
 ## 升级与卸载
 
 升级前请等待当前任务结束，从托盘退出旧版，再用新版安装器安装到原目录。
@@ -83,4 +89,4 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
 
 两种方式都会保留个人工作文件、备份、已下载的微信附件和原始素材。卸载不会撤销服务商签发的密钥，或删除微信和其他服务中的数据。
 
-当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.0)
+当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.1)
