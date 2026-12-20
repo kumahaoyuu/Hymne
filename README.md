@@ -1,24 +1,23 @@
-# Hymne v1.0.3
+# Hymne v1.0.4
 
 Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne 可以通过微信提醒你查看进度、处理报错或回复程序的输入请求。
 
-**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.3/HymneSetup.exe)
+**[▶ 观看宣传片](https://kumahaoyuu.github.io/Hymne/)**　·　03:15　·　中英字幕　·　[下载 Windows 版](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.4/HymneSetup.exe)
 
 [![Hymne 宣传片《电脑在跑，你也可以。》点击封面在线观看，时长 3 分 15 秒](docs/hymne-film.jpg)](https://kumahaoyuu.github.io/Hymne/)
 
-## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.3/HymneSetup.exe)
+## [下载 HymneSetup.exe](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.4/HymneSetup.exe)
 
-**Windows 10 / 11 x64**　·　在线安装器约 614 KiB　·　需要 .NET Framework 4.8　·　[版本说明](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.3)
+**Windows 10 / 11 x64**　·　在线安装器约 618 KiB　·　需要 .NET Framework 4.8　·　[版本说明](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.4)
 
-### v1.0.3 更新
+### v1.0.4 更新
 
-- **微信回答 Codex 选择题**　发「查看 Codex 选项」读取题目，再发「第1题选1」。最后发「Codex 提交答案」确认提交。
-- **图片和文件一起发**　支持按数量或编号选择，最多一次提交 10 份附件。比如「把这两张截图发给 Codex，并输入：修复选择问题」。
-- **同名附件更好选**　修复多张图片同名时反复询问编号、选定附件后丢失提示词的问题。
+- **应用内更新**　在「设置 → 通用 → 应用管理」手动检查更新，选择「立即更新」或「暂不更新」，无需打开浏览器。
+- **原目录替换**　安装版和完整解压版都能更新。安装器校验通过后再替换旧文件，保留设置与历史记录，完成后自动重启。
 
-使用桌面队列答题时，请将绑定对话的完整问题卡片置于前台。按数量选附件时，Hymne 会从最近 5 分钟内收到、尚未取用的附件中选取。更早的附件可用「附件列表」里的编号指定。
+有任务运行时，请等任务结束后再更新。
 
-**v1.0.2 安装版** 可在「设置 → 通用 → 应用管理 → 检查更新」中选择「立即更新」或「暂不更新」。更早版本请等任务结束，从托盘退出后，用新版安装器安装到原目录。原目录升级成功后，安装器会替换旧程序，清理临时备份和资源包，保留设置与任务记录。
+**从旧版本升级**　v1.0.2 和 v1.0.3 安装版可先点「检查更新」。如果只看到「查看发布页」，请从托盘退出 Hymne，运行上方安装器，选中原来存放 Hymne.exe 的目录，点「立即更新」。这一步只需做一次。
 
 ### 安装步骤
 
@@ -35,7 +34,7 @@ Windows 上的 AI 桌面伙伴。电脑运行训练或仿真任务时，Hymne �
 
 ## Edge 提示“很少有人下载”时怎么办？
 
-Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [Hymne v1.0.3 发布页](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.3)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
+Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请先确认安装器来自 [Hymne v1.0.4 发布页](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.4)。以下步骤仅适用于截图中的“很少有人下载”提示。如果提示检测到病毒或恶意软件，请停止安装。
 
 **1. 打开下载菜单，选择「保留」。**
 
@@ -49,7 +48,7 @@ Hymne 安装器目前未签名，Edge 可能会显示“发布者未知”。请
 
 **3. 选择「仍然保留」。**
 
-点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.3/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
+点击展开菜单中的 **「仍然保留」**。保存完成后，核对文件与[同一版本的 SHA-256 校验值](https://github.com/kumahaoyuu/Hymne/releases/download/v1.0.4/SHA256SUMS.txt)一致，再点击「打开文件」启动安装器。
 
 <p>
   <img src="docs/edge-2.png" width="45%" alt="第 2 步，点击删除按钮右侧红圈中的下拉箭头">
@@ -83,7 +82,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
 
 ## 升级与卸载
 
-从 v1.0.2 起，安装版可在 **设置 → 通用 → 应用管理 → 检查更新** 中升级到最新正式版。选择「暂不更新」后，下次想升级时再手动检查即可。使用解压版时，请从发布页获取安装器。
+从 v1.0.2 起，安装版可在 **设置 → 通用 → 应用管理 → 检查更新** 中升级到最新正式版。选择「暂不更新」后，下次想升级时再手动检查即可。从 v1.0.4 起，完整解压版也可以直接在原目录更新。
 
 打开 **设置 → 通用 → 应用管理 → 卸载 Hymne** 即可选择卸载方式。也可以从托盘退出后，在 Windows 设置的「应用」里卸载。
 
@@ -92,4 +91,4 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HymneSetup.exe'
 
 两种方式都会保留个人工作文件、备份、已下载的微信附件和原始素材。卸载不会撤销服务商签发的密钥，或删除微信和其他服务中的数据。
 
-当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.3)
+当前安装器未进行代码签名。[查看版本说明和 SHA-256 校验文件](https://github.com/kumahaoyuu/Hymne/releases/tag/v1.0.4)
